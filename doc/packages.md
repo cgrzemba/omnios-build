@@ -131,6 +131,7 @@
 | library/python-3/asn1crypto-315	| 1.5.1			| https://pypi.org/rss/project/asn1crypto/releases.xml
 | library/python-3/argcomplete-315		| 3.8.0		| https://pypi.org/rss/project/argcomplete/releases.xml
 | library/python-3/argparse-manpage-315		| 4.8.0		| https://pypi.org/rss/project/argparse-manpage/releases.xml
+| library/python-3/distro-315		| 1.9.0		| https://pypi.org/rss/project/distro/releases.xml
 | library/python-3/attrs-315		| 26.1.0		| https://pypi.org/rss/project/attrs/releases.xml
 | library/python-3/cffi-315		| 2.1.1			| https://pypi.org/rss/project/cffi/releases.xml
 | library/python-3/coverage-315		| 7.17.5		| https://pypi.org/rss/project/coverage/releases.xml
@@ -144,6 +145,7 @@
 | library/python-3/meson-315		| 1.12.1		| https://github.com/mesonbuild/meson/releases https://mesonbuild.com/
 | library/python-3/packaging-315	| 26.4			| https://pypi.org/rss/project/packaging/releases.xml
 | library/python-3/pip-315		| 26.3			| https://pypi.org/rss/project/pip/releases.xml
+| library/python-3/psutil-315		| 7.2.2 | https://pypi.org/rss/project/psutil/releases.xml
 | library/python-3/pycodestyle-315	| 2.15.0		| https://pypi.org/rss/project/pycodestyle/releases.xml
 | library/python-3/pycparser-315	| 3.12			| https://pypi.org/rss/project/pycparser/releases.xml
 | library/python-3/pycurl-315		| 7.49.0		| https://pypi.org/rss/project/pycurl/releases.xml
