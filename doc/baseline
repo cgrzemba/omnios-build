@@ -302,6 +302,7 @@ omnios library/python-3/asn1crypto-315
 omnios library/python-3/attrs-313 o
 omnios library/python-3/attrs-315
 omnios library/python-3/argcomplete-315
+omnios library/python-3/argparse-manpage-315
 omnios library/python-3/cffi-313 o
 omnios library/python-3/cffi-315
 omnios library/python-3/coverage-313 o
